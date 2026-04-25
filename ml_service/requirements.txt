@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+python-multipart
+torch
+torchvision
+timm
+ultralytics
+scikit-learn
+pandas
+numpy
+pillow
+kaggle
+pymongo
+python-dotenv
+requests
+joblib
+openpyxl
